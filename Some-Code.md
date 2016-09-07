@@ -15,7 +15,7 @@ Below is a block of test code:
 
 *--- End Test ---*
 
-    ```html
+```javascript
     <html>
         <head> 
             <title>test</title>
@@ -24,4 +24,4 @@ Below is a block of test code:
             <h1>test</h1>
         </body>
     </head>
-    ```
+```
