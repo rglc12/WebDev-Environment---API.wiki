@@ -15,7 +15,7 @@ Below is a block of test code:
 
 *--- End Test ---*
 
-```javascript
+```html
     <html>
         <head> 
             <title>test</title>
