@@ -14,3 +14,12 @@ Below is a block of test code:
     </head>
 
 *--- End Test ---*
+
+    '''<html>
+        <head> 
+            <title>test</title>
+        </head>
+        <body>
+            <h1>test</h1>
+        </body>
+    '''</head>
