@@ -15,6 +15,8 @@ Below is a block of test code:
 
 *--- End Test ---*
 
+*--- Syntax Test ---*
+
 ```html
     <html>
         <head> 
@@ -25,3 +27,5 @@ Below is a block of test code:
         </body>
     </head>
 ```
+
+*--- End Test ---*
